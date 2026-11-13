@@ -1,4 +1,4 @@
-# Teams Resource Launcher
+# Engage - TGS
 
 A custom Microsoft Teams personal app that displays one configured Viva Engage
 network inside a Teams tab. It was built to show a parent tenant's Engage
@@ -18,9 +18,9 @@ this was verified for the parent network configured here.
      `consult4d.github.io` and the host from `VITE_ENGAGE_URL` in
      `validDomains`.
    - Increase `version` whenever you resubmit the app.
-3. Replace the sample `public/color.png` and `public/outline.png` with your
-   branded Teams app icons before submission. Teams requires a 192x192 color
-   icon and a 32x32 transparent outline icon.
+3. Review `public/color.png` and `public/outline.png` and confirm you have
+   permission to use their branding before submission. Replace them if needed.
+   Teams requires a 192x192 color icon and a 32x32 transparent outline icon.
 
 For GitHub Pages deployments, add a repository Actions secret named
 `VITE_ENGAGE_URL` under **Settings → Secrets and variables → Actions**. The
